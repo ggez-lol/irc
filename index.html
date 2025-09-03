@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>IRC Web Client</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen" class="screen">
+    <h1>Connect to IRC</h1>
+    <input id="ws-url" placeholder="WebSocket URL (ws://your-ip:8765)" value="ws://YOUR_SERVER_IP:8765">
+    <input id="nickname" placeholder="Nickname" value="webuser">
+    <input id="channel" placeholder="Channel (#general)" value="#general">
+    <button id="connect-btn">Connect</button>
+  </div>
+
+  <div id="chat-screen" class="screen hidden">
+    <div id="chat-box"></div>
+    <input id="input" placeholder="Type a message or command..." autofocus>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
